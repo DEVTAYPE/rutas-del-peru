@@ -1,0 +1,98 @@
+{
+  "hero": {
+    "width": 3000,
+    "height": 1254,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2400
+    ]
+  },
+  "hero-mobile": {
+    "width": 1003,
+    "height": 1254,
+    "widths": [
+      640,
+      1003
+    ]
+  },
+  "destino-cusco": {
+    "width": 3000,
+    "height": 2250,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2400
+    ]
+  },
+  "destino-paracas": {
+    "width": 2372,
+    "height": 1779,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2372
+    ]
+  },
+  "destino-amazonia": {
+    "width": 2667,
+    "height": 2000,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2400
+    ]
+  },
+  "galeria-trekking": {
+    "width": 1503,
+    "height": 1879,
+    "widths": [
+      640,
+      1024,
+      1503
+    ]
+  },
+  "galeria-dunas": {
+    "width": 3000,
+    "height": 2000,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2400
+    ]
+  },
+  "galeria-rio": {
+    "width": 1350,
+    "height": 1688,
+    "widths": [
+      640,
+      1024,
+      1350
+    ]
+  },
+  "galeria-cocina": {
+    "width": 2000,
+    "height": 2000,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2000
+    ]
+  },
+  "galeria-terrazas": {
+    "width": 3000,
+    "height": 2000,
+    "widths": [
+      640,
+      1024,
+      1600,
+      2400
+    ]
+  }
+}
